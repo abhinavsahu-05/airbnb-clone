@@ -15,8 +15,7 @@ const port = process.env.PORT || 6000
 app.use(express.json())
 app.use(cookieParser())
 app.use(cors({
-
-    origin: "https://airbnb-frontend-1300.onrender.com",
+    origin: ["http://localhost:5173", "https://airbnb-frontend-1300.onrender.com"],
     credentials: true
 }))
 
